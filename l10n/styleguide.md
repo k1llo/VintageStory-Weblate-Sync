@@ -20,3 +20,10 @@
 - Preserve all VTML/HTML tags (`<br>`, `<strong>...</strong>`, `<i>...</i>`, `<a href="...">...</a>`, `<font ...>...</font>`, `<hk>...</hk>`, `<icon ...>`) and their attributes verbatim. Translate only visible text inside tags.
 - Keep UI labels concise so they fit buttons and HUD slots.
 - For lore, books, and handbook entries, use natural, literary Belarusian with period-appropriate tone rather than literal English calques.
+- Distinguish Belarusian `цяпер` ("now / right now") from `зараз` ("soon / in a moment").
+- Avoid Russianisms: use `прызначыць` / `перапрызначыць` (not `назначыць`), `апора` for physical support (not `падтрымка`), and avoid active participles ending in `-ючы` / `-ачы`.
+## Register and Address (Ты vs Вы)
+- Use formal/polite `вы` for game UI, menus, tooltips, error messages, tutorials, and handbook instructions (`Паспрабуйце яшчэ раз`, `Утрымлівайце мапу...`, `Пагаварыце з...`).
+- Use informal `ты` in NPC dialogues (traders, villagers, quest givers talking to the player, and the player replying to them).
+- Use formal `вы` in dialogues/lore ONLY when addressing multiple people (e.g., `вам, серафімам`) or when social hierarchy explicitly requires it (e.g., addressing a king, noble, or high official in lore texts).
+- Translate English gender-neutral singular `they`/`them` referring to one specific person (e.g., `my colleague`) in singular Belarusian (matching the noun's gender, e.g. `ён`/`яго` for `калега`), never as plural `яны`/`ім`.
