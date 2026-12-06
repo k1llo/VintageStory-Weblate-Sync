@@ -184,15 +184,18 @@ def check_forbidden(
     return issues
 
 
-def key_domain(key: str) -> str:
-    """Group Vintage Story keys by semantic domain prefix."""
-    clean_key = key.split(":", 1)[-1]
-    if "-" in clean_key:
-        return clean_key.split("-", 1)[0].lower()
-    if "." in clean_key:
-        return clean_key.split(".", 1)[0].lower()
-    return "misc"
+DOMAIN_PREFIX_RE = re.compile(r"^([a-zA-Z0-9_]{2,32})[-.]")
 
+
+def key_domain(key: str) -> str:
+    """Group Vintage Story keys by identifier prefix; sentence keys go to 'misc'."""
+    clean_key = key.split(":", 1)[-1]
+    if any(ch in clean_key for ch in (" ", "/", "\\", "{", "}")):
+        return "misc"
+    match = DOMAIN_PREFIX_RE.match(clean_key)
+    if match:
+        return match.group(1).lower()
+    return "misc"
 
 def tokenize(text: str) -> set[str]:
     return {
@@ -382,13 +385,26 @@ def cmd_prep_extract(args: argparse.Namespace) -> int:
             continue
         by_domain[key_domain(key)].append({"key": key, "en": en_clean, "be": be_val})
 
-    args.out_dir.mkdir(parents=True, exist_ok=True)
-    chunk_idx = 0
+    # Fold tiny domains into 'misc' to avoid hundreds of 1-10 key files
+    min_domain_size = max(25, args.chunk_size // 8)
+    packed: dict[str, list[dict[str, str]]] = defaultdict(list)
     for domain, items in sorted(by_domain.items()):
+        if domain != "misc" and len(items) < min_domain_size:
+            packed["misc"].extend(items)
+        else:
+            packed[domain].extend(items)
+
+    args.out_dir.mkdir(parents=True, exist_ok=True)
+    for old_file in args.out_dir.glob("extract_*.json"):
+        old_file.unlink()
+
+    chunk_idx = 0
+    for domain, items in sorted(packed.items()):
+        safe_domain = re.sub(r"[^a-z0-9_]+", "_", domain).strip("_") or "misc"
         for offset in range(0, len(items), args.chunk_size):
             chunk_idx += 1
             chunk = items[offset : offset + args.chunk_size]
-            out_file = args.out_dir / f"extract_{chunk_idx:03d}_{domain}.json"
+            out_file = args.out_dir / f"extract_{chunk_idx:03d}_{safe_domain}.json"
             out_file.write_text(
                 json.dumps(chunk, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
             )
