@@ -39,5 +39,5 @@ Thumbs.db
 !dist/
 !dist/build-history.json
 !dist/changelog_*.txt
-
+l10n/work/
 dist/

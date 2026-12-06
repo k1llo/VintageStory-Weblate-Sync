@@ -1,0 +1,922 @@
+en_term,be_term,forbidden,category,notes
+about,інфармацыя; аб праграме; аб,,tech,
+accent color,дамінуючы колер,,tech,
+access,доступ,,tech,MS
+accessibility,спецыяльныя магчымасці,,tech,"Samsung, Google, MS"
+account,"уліковы запіс, уліковага запісу, уліковым запісе",конт,tech,
+accounts,"уліковыя запісы, уліковых запісаў, уліковымі запісамі",,tech,
+action,дзеянне,,tech,
+activate,актываваць,,tech,"Samsung, MS"
+activation,актывацыя,,tech,"Samsung, MS"
+active,актыўны,,tech,"Samsung, Google, MS"
+activities,дзеянні; дзейнасць; актыўнасць,,tech,
+add,дадаць,,tech,
+add-in,надбудова,,tech,
+add-on,дадатковы кампанент,"даданне, пашырэнне",tech,
+adjust,рэгуляваць; дапасаваць,,tech,"Samsung — рэгуляваць, дапасаваць; наладзіць MS — рэгуляваць"
+adjustment,рэгуліроўка,,tech,"MS — рэгуліроўка; карэкціроўка, карэкцыя"
+administrator,адміністратар,,tech,трэба адрозніваць ад кіраўнікоў у ТГ.
+admit,дапусціць,,tech,Samsung
+adress,адрас,,tech,
+adult,дарослы,,tech,
+airplane mode,"рэжым палёту, рэжым «У самалёце»",,tech,"рэжым палёту — Google, MS рэжым «У самалёце» — Samsung"
+alert,абвестка; сігнал,,tech,"Samsung, Google, MS"
+algorithm,"алгарытм, алгарытму",,tech,
+align,выраўнаваць,,tech,"Samsung, MS"
+alignement,выраўноўванне,выроўніваньне,tech,MS
+all,усё,,tech,
+allow,дазволіць,,tech,
+AM,AM,,tech,
+amazing,цудоўна; цудоўны,,tech,
+amount,колькасць,,tech,Samsung
+angle,вугал,,tech,Англа-бел
+answer,адказаць; адказ,,tech,
+app,праграма,,tech,
+application,праграма,"прыкладанне, дадатак, прыстасаванне, аплікацыя",tech,
+application shortcut,ярлык праграмы,,tech,Samsung
+apply,ужыць,,tech,Samsung
+architecture,архітэктура,,tech,
+archive,архіў,,tech,
+area,вобласць,,tech,"ms, google, samsung"
+as available,паводле наяўнасці,,tech,Samsung
+assign,прызначыць,,tech,"Samsung, MS"
+assignment,прызначэнне,,tech,Samsung
+associated,звязаны,,tech,MS
+at least,прынамсі,,tech,у гэтым сэнсе коскамі не адасабляецца
+attach,далучыць,,tech,"Samsung, MS"
+attachment,далучэнне,,tech,Samsung
+attribute,атрыбут,,tech,
+audio,аўдыя,,tech,
+audio player,аўдыяпрайгравальнік,,tech,
+authentication,праверка сапраўднасці,,tech,
+authorization,аўтарызацыя,,tech,MS — аўтарызацыя
+authorize,аўтарызаваць,,tech,MS
+automatic,аўтаматычна,,tech,
+autorun,аўтазапуск,,tech,Samsung
+available,даступны; у сетцы,,tech,MS
+average,сярэдні,,tech,
+axis,"вось, восі",,tech,"Samsung, MS"
+B,B — Б (калі маецца на ўвазе байт); b — б (калі маецца на ўвазе біт),,tech,няма ў CLDR
+Back,Назад,,tech,MS
+back up,рэзерваваць; рэзервовая копія; рэзервовае капіяванне,,tech,Samsung
+background,фон; фонавы,,tech,"Google, Samsung"
+backup,рэзерваваць; рэзервовая копія; рэзервовае капіяванне,,tech,Samsung
+bad,нестабільны; праблемны; неадпаведны; непадыходзячы; дрэнны,,tech,
+bad network,нестабільнае злучэнне,,tech,
+bad word,непрыстойнае слова,,tech,MS
+badge,значок,,tech,"MS — значок, эмблема Google — значок"
+bandwidth,паласа прапускання,,tech,"Samsung, MS — паласа прапускання MS — прапускная ўласцівасць"
+bar,панэль,,tech,"Samsung, Google, MS"
+batch,пакет,,tech,"Google, MS"
+battery,акумулятар; батарэя,,tech,"Samsung, Google, MS"
+battery level,узровень акумулятара,,tech,MS
+battery life,"рэсурс акумулятара, тэрмін працы акумулятара",,tech,рэсурс акумулятара — Google тэрмін працы акумулятара — MS
+battery power,зарад акумулятара,,tech,Samsung
+Battery saving,Эканомія зараду,,tech,Google
+because,бо,,tech,выключна дзеля аднастайнасці
+below,ніжэй,,tech,Samsung
+bitwise,пабітавы,,tech,
+black,чорны,,tech,
+blue,сіні,,tech,
+bluetooth,bluetooth,,tech,
+blur,размытасць,,tech,
+body,змест (дакумента); цела,,tech,"Samsung — змест (дакумента) MS — тэкст (паведамлення) Думаю, што тут можна лічыць паведамленне і дакумент сінонімамі"
+bookmark,закладка,,tech,"Google, Samsung"
+both,абодва,,tech,
+Bounce Keys,Пругкія клавішы,,tech,
+Brest,Брэст,,tech,
+brightness,яркасць,,tech,Google
+broadband,шырокапалосны,,tech,"Samsung, MS"
+brown,карычневы,,tech,
+browser,браўзер,браўзар,tech,
+browser history,гісторыя браўзера,,tech,Samsung
+brush,пэндзаль,,tech,Samsung
+bug,"памылка; bug (там, дзе ў інтэрфэйсе ёсць надпіс bug, альбо ўзнікае нейкая іншая неадназначнасць)",,tech,
+built-in,убудаваны,,tech,MS
+busy,заняты,,tech,"MS, Samsung"
+C++ Header,Загаловачны файл C++,,tech,
+cache,кэш,,tech,"MS, Samsung"
+calculate,вылічыць,,tech,
+calendar,"каляндар, календара",каляндара,tech,
+calendars,календары,каляндары,tech,
+calibration,каліброўка,,tech,"Samsung, MS"
+call,выклік,,tech,
+can't,"немагчыма (без займенніка); нельга, не можаце (з асобай: you cannot); ",,tech,
+cancel,скасаваць,"адмяніць, адхіліць",tech,
+canceled,"скасаваны, скасаваная, скасаванае (дзеепр.); скасавана",,tech,
+cancellation,скасаванне,,tech,
+cancelled,скасавана,,tech,
+cancelling,скасаванне,"скасоўванне, касаванне",tech,
+cannot,"немагчыма (без займенніка); нельга, не можаце (з асобай: you cannot); ",,tech,cannot unzip the archive — немагчыма распакаваць архіў
+canvas,палатно,,tech,
+certificate,сертыфікат,,tech,
+Ceuta,Сеута,,tech,
+change,змяніць,,tech,
+changes,змены,,tech,
+charge,спаганяць плату (часцей за ўсё: можа спаганяцца плата); аплата; выдатак; зараджаць (акумулятар),,tech,"MS, Samsung"
+chart,дыяграма,,tech,Samsung
+chat,чат,,tech,
+character,сімвал,,tech,
+check,праверка; праверыць,,tech,Google
+check box,птушка,сцяжок,tech,"Google, Samsung, MS сцяжок — крывая калька з рускай, якую не рэкамендуецца выкарыстоўваць"
+check-box,птушка,,tech,гл. check box
+checkbox,птушка,,tech,гл. check box
+checking,праверка,,tech,MS
+choose,выбраць,,tech,
+clear,ачысціць,,tech,
+click,"націскаць, націснуць, націсніце; націсканне","пстрык; пстрыкнуць, шчаўчок, клік",tech,"націсканне - MS, Google, Samsung"
+client,кліент,,tech,
+clipboard,буфер абмену,кішэня,tech,"MS, Google, Samsung"
+close,закрыць,,tech,
+code,код,,tech,
+coil,шпуля,,tech,Samsung
+color,колер; колеравы,,tech,
+color scheme,колеравая схема,,tech,
+color theme,колеравая тэма,,tech,
+Colour picker,Выбар колеру,,tech,"Google, Samsung"
+command,каманда,,tech,Samsung
+commit,commit (Git),,tech,
+community,супольнасць,,tech,
+compatibility,сумяшчальнасць,,tech,"Samsung, Google, MS"
+complete,выканаць; завяршыць; завершана,,tech,
+completed,завершана; выканана,,tech,MS
+complex,складаны; камплексны (лік),,tech,
+compress,сц­іскаць,,tech,Samsung
+computer,камп'ютар,кампутар,tech,
+configuration,канфігурацыя,,tech,MS
+configure,канфігураваць,,tech,"MS, samsung"
+connect,злучыць; злучацца; падлучаць (дыск); падлучацца (фізычна),,tech,"MS, Samsung"
+connected,злучаны; падлучаны (дыск),,tech,
+connection,злучэнне; падлучэнне (фізычнае),,tech,
+connection manager,менеджар злучэнняў; менеджар падлучэнняў (фізычных),,tech,
+connections,злучэнні; падлучэнні (фізычныя),,tech,
+connector,пераходнік,,tech,Samsung
+contain,змяшчаць; утрымліваць,,tech,"Samsung, MS"
+continue,працягнуць,,tech,"MS, Samsung"
+copy,капіяваць; копія,,tech,"Капіяваць — гэты тэрмін больш традыцыйна-беларускі. Яго выкарыстоўвае Microsoft і прыняты ў Telegram. Само слова можна знайсці ў наркамаўскіх слоўніках, напрыклад: ""Тлумачальны слоўнік беларускай літаратурнай мовы"" 2016 г. Капіраваць — гэты тэрмін выкарыстоўвае Google і Samsung. Больш распаўсюджаны ў слоўніках і з ім акурат не будзе праблемаў кшталту аманіміі."
+could not,не ўдалося,,tech,
+couldn't,не ўдалося,,tech,
+create,стварыць,,tech,
+creation,стварэнне,,tech,
+creator,стваральнік,,tech,
+creditionals,уліковыя даныя,,tech,
+Croatia,Харватыя,,tech,
+currency,валюта,,tech,
+current,бягучы,,tech,
+cyan,блакітны,,tech,
+daily,штодня; штодзённы; за дзень,,tech,"MS, Samsung"
+danger,небяспека,,tech,
+dark,цёмная (колеравая тэма),,tech,
+dash,злучок; панэль кіравання (сін. dashboard),,tech,Samsung MS — працяжнік
+dashboard,панэль кіравання,,tech,Google
+data,даныя,"данні, дадзеныя",tech,"Калі маецца на ўвазе information, можна «звесткі»"
+date,дата,,tech,
+day,дзень; дзённая (колеравая тэма),,tech,
+day classic,Класічная дзённая (колеравая тэма),,tech,
+debug,"адладка; адладзіць, адладжваць; адладачны",,tech,
+debugging,адладка,,tech,
+decline,адхіліць,,tech,"Часам каб пазбегнуць блытаніцы патрэбны асобны пераклад кшталту ""выйсці, не захоўваючы"". Гл. cancel"
+decode,"раскадзіраваць(так пасляоўней), раскадаваць",,tech,Samsung — раскадаваць
+decompress,распакаваць,,tech,Samsung
+decompressing,распакаванне,,tech,
+decrease,паменшыць,,tech,Samsung
+decrypt,расшыфраваць,,tech,Samsung
+Dedicated Graphics Card,дыскрэтная відэакарта,,tech,
+default,перадвызначаны,,tech,"стандартны; перадвызначаны — Google, Samsung Standart <> default, таму рэкамендуецца ўжываць толькі ""перадвызначаны"""
+define,вызначаць,,tech,MS
+delay,"затрымліваць; адкаладанне, затрымка",,tech,"Samsung, MS"
+delete,выдаліць,,tech,
+deny,забараніць,,tech,
+dependency,залежнасць,,tech,MS
+dependent,залежны,,tech,MS
+depending,у залежнасці ад,,tech,Samsung
+deprecated,"недапушчальна, забаронена; састарэла",,tech,
+description,апісанне,,tech,
+deselect,скасаваць вылучэнне,,tech,MS — скасаваць вылучэнне
+deselect all,скасаваць выбар,,tech,MS — скасаваць выбар
+desktop,"працоўны стол; асяроддзе (desktop environment, e.g. GNOME, KDE)",,tech,
+details,падрабязнасці,,tech,
+detect,"выявіць, вызначыць",,tech,"выявіць — MS выявіць, вызначыць — Samsung"
+developer,распрацоўшчык,,tech,
+device,прылада,,tech,
+diagram,"дыяграма, схема",,tech,
+dialog,дыялогавае акно,,tech,MS
+diameter,дыяметр,,tech,Англа-бел
+dictionary,слоўнік,,tech,
+different,іншы,,tech,
+digital,лічбавы,,tech,
+digital storage,лічбавае сховішча,,tech,
+directory,каталог,,tech,
+disable,адключыць,,tech,
+disabled,адключана,,tech,
+discard,скасаваць; адмовіцца ад,,tech,"Samsung — скасаваць Google — скасаваць MS — скасаваць ""скасаваць""(часта побач з cancel атрымліваем сітуацыю ""скасаваць/скасаваць"", ці ""Скасаваць? скасаваць/ОК"")"
+discard changes,адмовіцца ад змен,,tech,"MS — адмяніць змены, скасаваць змены Аляксандар Шумскі: ""Карацей, як варыянты: discard changes - 1) Адхіліць змены (даслоўна) 2) Адмовіцца ад змен (больш літаратурна)"""
+disconnect,адлучыць,,tech,
+discovery,выяўленне,,tech,MS
+disk,"дыск, дыска",,tech,
+disk space,месца на дыску,,tech,MS — месца на дыску; прастора на дыску
+dismiss,адхіліць,,tech,
+dismissed,адхілены,,tech,
+display,паказваць; паказ; дысплэй; адлюстроўваць,,tech,"Google, Samsung"
+document,дакумент,,tech,
+documentation,­дакументацыя,,tech,MS
+does not,не,,tech,
+does not Expire,не мае тэрміну,,tech,
+done,гатова,,tech,
+down,уніз,,tech,MS
+download,"спампаваць, спампоўваць; спампоўка (аб'ект), спампоўкі",,tech,
+downloader,"менеджар спампоўвання, менеджар спамповак",,tech,
+downloading,спампоўванне (працэс),спампаванне,tech,
+draft,чарнавік,,tech,
+drag,перацягнуць; перацягніце; перацягванне,,tech,"Samsung, Google"
+drag and drop,перацягванне,,tech,MS
+drawer,высоўнае меню,,tech,"Samsung, Google"
+drive,дыск; дыскавод,,tech,"дыск (An area of storage that is formatted with a file system and has a drive letter. The storage can be a floppy disk, a CD or DVD, a hard disk, or another type of disk.) дыскавод, прывад (A hardware device that reads data from and writes data to floppy disks.) MS"
+due date,тэрмін выканання,,tech,"Samsung, Google"
+duplicate,дублікат,,tech,
+each,кожны,,tech,Samsung
+easy,просты; проста,,tech,
+edge,край,,tech,
+edit,рэдагаваць,,tech,
+editor,рэдактар,,tech,MS
+education,адукацыя,,tech,
+electronics,электроніка,,tech,MS
+embedded,убудаваны,,tech,Google
+emit,выдаваць,,tech,
+emoji,эмодзі,,tech,
+enable,уключыць,,tech,
+enabled,уключана,,tech,
+encode,кадзіраваць; закадзіраваць,кадаваць,tech,"Кадаваць — няма ў слоніках. Калі прымаем кадованне, тады давайце выдумаем кадоўку. Але самс і гугл ва ўсю выкарыстоўваюць словы, вытворныя ад кадаваць"
+encoder,"кадавальнік, кадзіравальнік",,tech,Google — кадавальнік
+encoding,кадзіроўка (аб'ект); кадзіраванне (працэс),,tech,
+encrypt,шыфраваць; зашыфраваць,,tech,"Samsung, MS"
+encrypted,зашыфраваны,,tech,
+encryption,шыфраванне,,tech,
+end call,завяршыць,,tech,
+enlarge,павялічыць,,tech,Samsung
+enough,дастаткова,,tech,
+enter,увядзіце,,tech,
+erase,сцерці; сцерці даныя,,tech,
+error,памылка,,tech,
+estimated,прыблізны,,tech,
+estimating,ацэньванне,,tech,
+event,падзея,,tech,
+exception,выключэнне; выключная сітуацыя,,tech,
+execution,выкананне,,tech,
+existing,існуючы,,tech,
+exit,выхад; выходзіць,,tech,
+expand,разгарнуць; разгортванне,,tech,"Samsung, MS"
+expandable,разгортвальны,,tech,Google
+expired,тэрмін дзеяння скончыўся; самазнішчылася (фота); знішчаны (файл),,tech,
+Expiry Date,Тэрмін дзеяння,,tech,
+extension,пашырэнне,,tech,
+external,знешні,,tech,
+external storage,вонкавае сховішча,,tech,
+extract,вынуць,,tech,
+failed,не ўдалося,,tech,
+failure,збой,,tech,failure to - не ўдалося
+favorite,дадаць у абраныя; абранае (калі яно адно),,tech,
+favorites,абраныя,,tech,
+feature,функцыя,,tech,Google
+feature graphic,індывідуальная графіка,,tech,Google
+featured,вартае ўвагі,,tech,"Google, Samsung — Вартае ўвагі MS — Вартае ўвагі; папулярнае"
+feed,"канал, навіны, лента навін",,tech,"Samsung, Google У Гугл ёсць радок channel feed — навіны канала"
+fetch,fetch (Git),,tech,
+file,"файл, файла",,tech,
+file property,уласцівасці файла,,tech,MS
+filesystem,файлавая сістэма,,tech,
+fill,запаўняць; запаўненне,,tech,"Samsung, Google"
+finalize,закончыць,,tech,няма ў тэрмінах
+find,знайсці,,tech,
+fingerprint,"адбітак пальца, лічбавы адбітак",,tech,"Google, Samsung"
+finish,скончыць; гатова,,tech,MS
+finished,скончана,,tech,
+firmware,убудаваная праграма; убудаванае ПЗ; прашыўка,,tech,"убудаваная праграма; убудаванае ПЗ — Samsung, Google"
+flip,"адлюстраваць (image, view); адлюстраванне; перавярнуць (калі маецца на ўвазе не адлюстраванне); пераварот",,tech,перавярнуць — Samsung пераварот — Google адлюстраваць — MS
+flipped,перавернуты,,tech,Samsung
+focus,"фокус, фокуса",,tech,"Google, MS"
+folder,папка,,tech,
+font,"шрыфт, шрыфту",,tech,
+force,прымусова,,tech,"Google, MS"
+forever,заўсёды,,tech,
+format,фармат,,tech,
+formatting,фармаціраванне,фарматаванне,tech,
+former,былы; папярэдні,,tech,MS
+friends,сябры,,tech,"MS, Samsung"
+gallery,галерэя,,tech,
+game,гульня,,tech,
+general,агульныя,,tech,
+genre,жанр,,tech,
+gift,падарунак,,tech,
+given,"дадзены, гэты",,tech,
+GNOME desktop,Асяроддзе GNOME,,tech,"гэта desktop environment, а не працоўны стол"
+GNOME Shell,Абалонка GNOME,,tech,
+go to,перайсці да,,tech,
+gradient,градыент,,tech,MS
+grant,дазволіць,,tech,
+gray,шэры,,tech,
+greek,грэчаскае (пісьмо),,tech,
+green,зялёны,,tech,
+grid view,выгляд сеткі,,tech,Samsung
+group,група,,tech,
+h,гадз (гадзіна); гадзіна,,tech,
+hard fail,крытычная памылка,,tech,MS
+hardware,"апаратны; абсталяванне, апаратнае забеспячэнне",,tech,апаратнае забеспячэнне; апаратны — Google апаратны; абсталяванне — Samsung
+header,загаловак; загаловачны файл,,tech,
+headphones,навушнікі,,tech,
+headset,гарнітура,,tech,"Samsung, Google, MS"
+height,вышыня,,tech,
+help,даведка,,tech,
+hide,хаваць,,tech,Samsung
+hints,падказкі,,tech,Samsung MS — паказальнік
+history,гісторыя,,tech,
+hold,утрымліваць; утрыманне,,tech,"Samsung, Google, MS"
+home,хатняя папка (калі маецца на ўвазе home folder); хатняя старонка (астатнія выпадкі); дадому (кнопка навігацыі),,tech,"у выпадку з папкай, робім па аналогіі з homepage"
+home phone,дамашні тэлефон,хатні тэлефон,tech,"пасля доўгіх абмеркаванняў спыніліся на тэрміне ""дамашні тэлефон"""
+homepage,хатняя старонка,,tech,"Samsung, Google, MS"
+Homyel',Гомель,,tech,
+horizontal,гарызантальны,,tech,
+host,хост,,tech,MS
+hot corners,гарачыя куты,,tech,"гэта чыста гномаўскі тэрмін, няма ў каго глядзець Спачатку было актыўныя куты, але вырашылі памяняць на гарачыя, каб не быо калізій кшталту hot corners are active"
+hot keys,спалучэнні клавіш,,tech,
+hotspot,хот-спот,,tech,"Google, Samsung"
+hour,гадзіна,,tech,
+hover,навесці,,tech,Samsung
+How-to,Iнструкцыi,,tech,MS
+Hrodna,Гродна,,tech,
+icon,значок,іконка,tech,
+ID,ідэнтыфікатар; ID,,tech,
+identity,асоба; ідэнтычнасць,,tech,"асоба; ідэнтычнасць — Samsung ідэнтычнасць, пасведчанне — MS"
+ignore,ігнараваць,,tech,
+image,відарыс,,tech,
+immediately,неадкладна,,tech,Samsung
+implementation,рэалізацыя,,tech,
+implemented,рэалізаваны,,tech,MS
+imprint,штамп,,tech,Samsung
+in a row,запар,,tech,Samsung
+in progress,выконваецца,,tech,Samsung
+include,уключыць,,tech,
+increase,павялічыць,,tech,Samsung
+independent,незалежны,,tech,
+index,індэкс,,tech,
+info,звесткі; інфармацыя,,tech,
+information,звесткі; інфармацыя,,tech,
+inhibit,заблакіраваць; блакіраваць,,tech,
+initializing,ініцыялізацыя,,tech,
+inline,убудаваны,,tech,Samsung
+input,"увесці; увод (працэс); уваход (фізічны раздым), аўдыяўваход (audio/sound input)",,tech,"але зважаем на кантэкст, можа быць audio input - галасавы ўвод і г.д."
+insert,"устаўляць, уставіць; устаўка",,tech,
+inserting,устаўка,,tech,
+install,усталяваць,,tech,
+installation,усталяванне (працэс); усталёўка (аб'ект),,tech,
+installed,усталяваны,,tech,
+installing,усталяванне,,tech,
+instance,вобраз,,tech,
+interface,інтэрфейс,,tech,
+internal,унутраны,,tech,
+internet,"інтэрнэт, інтэрнэту",сеціва,tech,
+Internet address,інтэрнэт-адрас,,tech,MS
+Internet connection,інтэрнэт-злучэнне,,tech,
+Internet history,гісторыя браўзера,,tech,Samsung
+Internet Protocol,інтэрнэт-пратакол,,tech,
+Internet sharing,супольны доступ да інтэрнэту,,tech,Samsung
+introspection,"інтраспекцыя, аналіз",,tech,
+invalid,памылковы,,tech,Samsung
+invite,запрашаць,,tech,
+issue,праблема,,tech,
+item,элемент,,tech,"Google, Samsung, MS"
+join,аб’яднаць; далучыць; далучыцца,,tech,"аб’яднаць; далучыць — MS далучыць, далучыцца — Samsung"
+joystick,джойстык,,tech,MS
+jump,перайсці,,tech,MS
+keep,захаваць,,tech,гл. save
+kernel,ядро,,tech,
+key,ключ; клавіша,,tech,"Samsung, MS"
+keybinding,прызначэнне клавіш; прызначыць клавішы,,tech,"hot key - гарачыя клавішы = спалучэнні клавіш, якія выклікаюць канкрэтнае дзеянне, часта стандартныя (напр. Сtrl+Z для скасавання) keybinding — працэс ці вынік прызначэння дзеянняў на клавішы, напрыклад, тых самым hot key-яў"
+keyboard,клавіятура,,tech,
+keyboard shortcut,спалучэнне клавіш,,tech,MS
+keystroke,спалучэнне клавіш,,tech,
+language,мова,,tech,
+laptop,ноўтбук,,tech,MS
+large,вялікі,,tech,
+latin,лацініца; лацінка (толькі беларуская),,tech,
+launch,запусціць; запуск,,tech,
+launcher,праграма запуску,,tech,
+launching,запуск,,tech,
+layer,слой,,tech,
+layout,макет; раскладка (клавіятуры),,tech,
+learn more,даведацца больш,,tech,
+legacy,састарэлая версія; ранейшая версія,,tech,MS — ранейшая версія; састарэлы
+letter,літара; ліст,,tech,Samsung
+library,бібліятэка,,tech,
+Libya,Лівія,,tech,
+license,ліцэнзія,,tech,
+light,святло; светлы,,tech,
+link,спасылка,,tech,
+linked,звязаны,,tech,"Google, Samsung"
+list,спіс,,tech,"Samsung, Google, MS"
+load,загружаць,,tech,
+loading,загрузка,,tech,
+location,месцазнаходжанне (геа.); размяшчэнне (файла на дыску),,tech,
+lock,блакіраваць; блакіраванне,блакаваць; блакаванне,tech,
+locked,заблакіраваны,,tech,
+log in,увайсці; уваход,,tech,
+log out,выйсці,,tech,
+login,уваход,,tech,
+login screen,экран уваходу,,tech,
+long,доўгі; доўга,,tech,
+lookup,пошук; агляд,,tech,MS
+m,хв (хвіліна); хвіліна,,tech,
+magnifier,лупа,,tech,Samsung
+magnify,павялічыць,,tech,Samsung
+manage,кіраваць; кіраванне,,tech,"MS, Samsung"
+management,кіраванне,,tech,"MS, Google"
+manager,менеджар (праграма); кіраўнік,,tech,"MS, Google, Samsung"
+manipulating,кіраванне,,tech,
+manual,ручны; уручную; дапаможнік,,tech,"Samsung, MS, Google"
+manually,уручную,,tech,"Samsung, MS"
+mark,пазначыць; знак; пазнака,,tech,"Samsung(пазначыць), MS"
+math,матэматыка,,tech,
+mathematics,матэматыка,,tech,
+maximize,разгарнуць,,tech,MS гэта калі мы маленькае акно робім велічынёй на ўвесь экран
+measure,вымяраць,,tech,
+media,медыя,,tech,
+Melilla,Мелілья,,tech,
+menu,меню,,tech,
+merge,аб'яднаць; зліццё; merge(Git),,tech,
+message,паведамленне,,tech,
+metadata,метаданыя,,tech,
+method,метад (праграмны); спосаб,,tech,MS
+"Micronesia, Federated States of",Федэратыўныя Штаты Мікранезіі,,tech,няма ў CLDR
+microphone,мікрафон,,tech,
+minimise,згарнуць,,tech,= minimize
+minimize,згарнуць,,tech,MS Samsung — згарнуць гэта калі мы хаваем акно
+Minsk,Мінск,,tech,
+minute,хвіліна,,tech,
+mirror,люстра; адлюстраваць,,tech,
+missing,"адсутнічае, адсутнічаюць; адсутнае, адсутныя",прапушчаны,tech,MS
+mode,"рэжым, рэжыму, рэжыме",,tech,
+modem,мадэм,,tech,MS
+moderator,мадэратар,,tech,MS
+modification,"змяненне, мадыфікацыя",,tech,
+modifier,мадыфікатар,,tech,
+modify,змяняць,,tech,Samsung
+monthly,штомесяц; штомесячны; за месяц,,tech,"MS, Samsung"
+more information,дадатковыя звесткі,,tech,
+mount,падключыць,,tech,"Google, Samsung"
+mouse,мыш,,tech,
+mouse pointer,указальнік мышы,,tech,
+mouse shortcut,каманда мышы,,tech,MS
+mouseover,навядзенне курсора,,tech,Google
+move,перамясціць,,tech,Samsung
+multimedia,мультымедыя; мультымедыйны,,tech,"Samsung, MS"
+multiple,некалькі,,tech,Samsung
+music,музыка,,tech,
+music player,музычны прайгравальнік,,tech,
+mute,адключыць гук,,tech,MS
+need,трэба,,tech,Samsung
+needed,неабходна; трэба,,tech,Samsung
+negative,негатыў; негатыўны,,tech,Samsung
+Netherlands Antilles,Нідэрландскія Антыльскія астравы,,tech,БелЭн няма ў CLDR
+network,сетка,,tech,MS
+Network Manager,Менеджар сетак,,tech,
+never,ніколі,,tech,
+new,"новы, новая",,tech,
+Newest,Самае новае,,tech,MS
+News,Навіны,,tech,MS
+next,далей; дал.,,tech,
+night blue,Сіняя начная (колеравая тэма),,tech,
+night mode,начны рэжым,,tech,
+No Repeat,Не паўтараць,,tech,
+no results found,нічога не знойдзена,,tech,
+no.,колькасць; нумар,,tech,
+noise,шум,,tech,
+none,няма; нічога; ніякі,,tech,
+normal,звычайны,,tech,Samsung
+not available,недаступна,,tech,Samsung
+not enough,недастаткова,,tech,Samsung
+not found,не знойдзена,,tech,
+not valid,несапраўдны; няправільны,,tech,Samsung
+note,нататка,,tech,"Google, MS"
+notes,нататкі,,tech,
+notification,апавяшчэнне,абвестка,tech,
+number,"нумар, нумара; колькасць; лік, ліку (мат.)",,tech,
+occurred,адбылася,,tech,Samsung
+off,выкл.,,tech,
+offline,па-за сеткай; пазасеткавы,,tech,Google
+offline area,пазасеткавая вобласць,,tech,Google
+offset,зрух; зрушэнне (працэс),,tech,MS
+ok,добра,,tech,
+on,укл.,,tech,
+on-screen,экранны,,tech,Google
+ongoing,бягучы,,tech,
+online,у сетцы,,tech,
+online account,уліковы запіс у сетцы,,tech,MS — уліковы запіс у сетцы; уліковы запіс інтэрнэт-сэрвісу
+online accounts,уліковыя запісы у сетцы,,tech,
+opacity,непразрыстасць,,tech,"Samsung, MS"
+open,"адкрыць (document, file, window, tab etc.)",,tech,Асобныя выпадкі кшталту «адгарнуць электронную кнігу на 20-й старонцы» прапаноўваю выносіць на абмеркаванне ў Telegram
+open with,адкрыць праз,адкрыць з,tech,
+operation,аперацыя,,tech,"Samsung, Google, MS"
+option,параметр; варыянт,,tech,"Google, Samsung"
+or,або; ці,,tech,
+orange,аранжавы,,tech,
+orientation,арыентацыя,,tech,Google
+original,зыходны; арыгінальны,,tech,Samsung
+OTA,бесправадны,,tech,Google
+other,"іншы, іншая",,tech,
+output,вывад; вывесці; выхад (аўдыя),,tech,"Samsung, MS Пра выхад падказаў сп. Шумск­і"
+overlap,накладацца,,tech,Samsung
+override,перавызначаць; перавызначэнне,,tech,MS
+overview,агляд,,tech,"ms, google"
+overwrite,перазапісаць; перазапіс,,tech,
+overwriting,перазапісванне,,tech,
+package,пакет,,tech,
+packaging,упакоўка,,tech,Google
+padding,водступ,,tech,
+page,старонка,,tech,
+pair,спалучыць,,tech,Google
+palete,палітра,,tech,
+pan,зрух; зрушваць,,tech,MS
+pane,панэль; вобласць,,tech,
+panning,зрух,,tech,
+parallel,"паралельны (мат.); распаралельваць (плыні кіравання), рабіць паралельнымі",,tech,
+parallelism,паралелізм,,tech,
+parallelism of algorithm,паралелізм алгарытму,,tech,
+parse,аналіз,,tech,Samsung
+parser,сродак аналізу,,tech,MS
+password,пароль,,tech,
+paste,уставіць,,tech,
+pause,паўза; прыпыніць,,tech,Samsung
+Peer-to-Peer,P2P,,tech,
+pending,чакаецца,,tech,
+photo,фота,,tech,
+picker,выбар; сродак выбару (элемент інтэрфейса),,tech,"выбар — MS, Google сродак выбару — MS"
+picture,відарыс; фота (калі гэта фота); малюнак (калі ён намаляваны),,tech,
+picture frame,фотарамка,,tech,
+pink,ружовы,,tech,
+pinned,"замацаваны, замацаваныя",,tech,
+placeholder color,запаўняльны колер,,tech,
+plain text,звычайны тэкст,,tech,Google
+play,іграць (музыку); гуляць (у гульню),,tech,
+playback,прайграванне,,tech,
+player,прайгравальнік (праграма),,tech,
+playlist,плэй-ліст,,tech,Google
+plug,падключыць (фізічны канэкт - як штэкер у гняздо),,tech,
+plug-in,убудова,,tech,
+plugin,убудова,,tech,"MS, Samsung, Google"
+PM,PM,,tech,
+pointer,указальнік; указка (лазерная),,tech,
+portrait,кніжная,,tech,
+position,пазіцыя,,tech,
+post,публікаваць; публікацыя; допіс,,tech,Google
+power,сілкаванне,,tech,калі не зразумела - электрасілкаванне
+Power Off,Выключыць,,tech,
+power saving,энергазберажэнне,,tech,Samsung
+powered by,на платформе,,tech,
+pre-release,перадфінальны,,tech,тэрмін by А. Шумскі)
+preference,параметр,,tech,
+preset,перадвызначаная налада,,tech,Samsung
+press,націсніце; націскаць,,tech,MS
+prev,наз.,,tech,
+preview,перадпрагляд,,tech,
+previous,папярэдні; назад (калі без назоўніка і побач з next),,tech,Samsung
+print,друк,,tech,MS — друк; друкаванне Samsung — друк Google — друк
+print preview,прагляд вобласці друку,,tech,MS
+printer,прынтар,,tech,MS
+printing,друк,,tech,MS
+privacy,прыватнасць,,tech,Samsung
+private,прыватны,,tech,"Samsung, Google, MS"
+productivity,прадукцыйнасць,,tech,"MS, Samsung"
+Profile,профіль,,tech,"Google, Samsung, MS"
+programming,праграмаванне,,tech,
+programming language,мова праграмавання,,tech,MS
+progress,ход выканання,,tech,Google
+promotion,прома-акцыя,,tech,"Google — прома-акцыі; прамоцыя, прома-ролік; прасоўванне Samsung — прома-акцыя MS — рэклама; распаўсюджванне"
+Promotions,Прома-акцыі,,tech,Google
+property,уласцівасць; уласцівасці,,tech,MS
+protected,абаронена; абаронены,,tech,Samsung
+protocol,пратакол,,tech,
+provide,пастаўляць,,tech,
+provider,пастаўшчык; служба,,tech,Samsung — пастаўшчык Google — служба
+provides,забяспечвае,,tech,
+public,публічны; агульнадаступны,,tech,Samsung
+pull,pull (Git),,tech,
+pull request,"pull request, запыт на ўнясенне змяненняў (Git)",,tech,
+push,push (Git),,tech,
+question,пытанне,,tech,
+queue,чарга,,tech,"Samsung, Google, MS"
+queuing,арганізацыя чаргі,,tech,"Трэба правяраць кантэкст, мабыць і не падыйдзе"
+quit,выйсці з; выйсці,,tech,
+radius,радыус,,tech,Англа-бел
+raw,неапрацаваны,,tech,MS
+read,чытанне,,tech,
+read-only,толькі для чытання,,tech,MS
+reader,чытальнік,,tech,"Samsung, MS"
+ready,"гатова (праграма), гатовы",,tech,Samsung
+reboot,перазагрузка; перазагружаць,,tech,Samsung
+record,запіс; запісваць,,tech,"MS, Google"
+recorder,запіс,,tech,MS
+rectangle,прамавугольнік,,tech,Англа-бел
+recurring,шматразовы; перыядычны,,tech,Samsung — шматразовы MS — перыядычны
+red,чырвоны,,tech,
+redo,узнавіць,,tech,
+refresh,абнавіць,,tech,"MS, Samsung"
+refreshed,абноўлены,,tech,Samsung
+region,рэгіён,,tech,
+regional Formats,рэгіянальныя фарматы,,tech,
+register,зарэгістравацца,,tech,
+registered,зарэгістраваны,,tech,
+reject,адхіліць,,tech,Google
+rejected,адхілена,,tech,Google
+release,"выпуск, выпуску",,tech,MS
+relevant,рэлевантны (выдача ў пошуку); адпаведны; важны; істотна,,tech,MS
+remind,напамінаць; нагадаць,,tech,"MS — напомніць, нагадаць"
+reminder,напамін,,tech,"Samsung, MS"
+reminders,напаміны,,tech,Google
+remote,аддалены; аддалена,,tech,"Google, Samsung, MS"
+remote control,аддаленае кіраванне,,tech,Google
+removable,здымны,,tech,
+remove,выдаліць,,tech,
+removed,выдаліў(-ла); выдалены,,tech,
+rename,перайменаваць,пераназваць,tech,
+repeat,паўтараць; паўтарэнне,,tech,
+report,справаздача,,tech,
+repository,рэпазіторый (Git),,tech,
+request,запыт,,tech,
+require,патрабаваць,,tech,"MS, Samsung"
+required,патрабуецца; абавязкова,,tech,патрабуецца — Samsung
+reset,скінуць; скід,,tech,Samsung
+resize,змяніць памер,,tech,"Samsung, Google"
+resolving,вырашэнне,,tech,
+resolution,раздзяляльнасць,"разрознасць, разрозненне, распазнавальнасць",tech,Google
+response,адказ; водгук,,tech,
+restart,перазапуск; перазапусціць,,tech,Samsung
+restart later,перазапусціць пазней,,tech,MS
+restart now,перазапусціць,,tech,"MS — Перазапусціць, Перазапусціць зараз"
+restore,аднавіць,,tech,"Samsung, Google, MS"
+restoring,аднаўленне,,tech,
+restrict,абмежаваць,,tech,Samsung
+restricted,абмежавана; абмежаваны,,tech,Samsung
+result,вынік,,tech,
+resume,узнавіць,,tech,
+revert,ск­інуць,,tech,гл. reset
+rights,правы,,tech,MS
+rotate,павярнуць,,tech,"Google, Samsung, MS"
+rotation,паварот,,tech,Samsung
+router,маршрутызатар,,tech,"ms, samsung"
+row,радок,,tech,Samsung
+run,выконваць; выканаць (каманду); запусціць (камп’ютар),,tech,"Samsung, MS"
+running,выкананне; запуск,,tech,
+s,с (секунда); секунда,,tech,
+safe,бяспечны,,tech,
+safely,бяспечна,,tech,
+safety,бяспека,,tech,
+saturation,насычанасць,,tech,"Samsung, Google"
+save,захаваць,,tech,
+save as,захаваць як,,tech,
+saving,захаванне,,tech,
+scans,сканаваныя дакументы,,tech,
+schedule,расклад; запланаваць; планаванне; графік,,tech,
+science,навука,,tech,
+screen,экран,,tech,
+screen capture,здымак экрана; здымак,,tech,
+screen reader,чытанне з экрана,,tech,Samsung
+screenshot,здымак экрана; здымак,,tech,
+script,"пісьмо (арабскае, кітайскае); скрыпт, сцэнарый",,tech,"MS — скрыпт, сцэнарый Samsung — сцэнарый"
+scroll,прагортваць; прагортка,,tech,"Google, Samsung"
+search,шукаць; пошук,,tech,
+search web,шукаць у інтэрнэце,,tech,
+second,секунда (мера часу); другі,,tech,
+secure,абаронены; бяспечны,,tech,"Samsung, MS"
+security,бяспека,,tech,
+select,выбраць; выбар,,tech,Samsung
+selected,выбранае,,tech,Samsung
+selected area,выбраная вобласць,,tech,Samsung
+selection,вылучэнне (працэс); вылучанае,,tech,MS — вылучанае; Samsung — вылучэнне
+selection mode,рэжым вылучэння,,tech,Samsung
+send,адправіць,,tech,
+sender,адпраўнік,,tech,
+separate,раздзяліць,,tech,
+separation,раздзяленне,,tech,
+separator,раздзяляльнік,,tech,MS
+sepia,сепія,,tech,
+server,сервер,,tech,
+service,сэрвіс,,tech,"Samsung, Google"
+service agreement,пагадненне на абслугоўванне,,tech,
+services agreement,пагадненне аб выкарыстанні сэрвісаў,,tech,
+session,сеанс,,tech,
+set,задаць,,tech,
+set up,наладзіць; наладка,,tech,"Google, Samsung"
+setting,налада,"наладка, настройка",tech,
+settings,"налады, налад","настройкі, наладкі",tech,
+setup,"наладжванне (працэс); усталяванне (app setup), усталяваць",наладка,tech,
+share,абагуліць,,tech,Samsung
+shared,абагулены,,tech,
+shelf,паліца,,tech,Google
+shell,абалонка,,tech,
+shortcut,ярлык; спалучэнне клавіш,,tech,MS — ярлык; цэтлік Google — ярлык; спалучэнне клавіш Samsung — ярлык
+shortcut menu,кантэкстнае меню,,tech,MS
+shortcuts pane,вобласць ярлыкоў,,tech,MS
+show,паказаць,,tech,
+sign in,увайсці,,tech,
+sign in with,увайсці праз,,tech,
+signed,падпісаны,,tech,Samsung
+significant,значны,,tech,
+site,сайт,,tech,Samsung — вэб-сайт; сайт MS — сайт
+size,памер,,tech,
+slide,слайд,,tech,
+slide show,слайд-шоў,,tech,
+slider,паўзунок,,tech,
+sliders,паўзункі,,tech,
+slideshow,паказ слайдаў,,tech,Samsung Google — слайд-шоу
+Slow Keys,Павольныя клавішы,,tech,
+soft fail,некрытычная памылка,,tech,MS
+software,праграмнае забеспячэнне; ПЗ,,tech,Samsung
+software update,абнаўленне ПЗ; абнаўленне праграмнага забеспячэння,,tech,Samsung
+Software Updater,Абнаўленне праграм,,tech,
+sorry,выбачайце,,tech,
+sort,сартаваць; сартаванне,,tech,"Samsung — сартаваць MS — сартаваць, упарадкоўваць; упарадкаванне, сартаванне, сарціроўка"
+sort by,сартаваць,,tech,Samsung
+sound,гук,,tech,"MS, Google, Samsung"
+sound card,гукавая карта,,tech,MS
+source,крыніца,,tech,
+source file,зыходны файл,,tech,MS
+space,прабел; прастора,,tech,Samsung
+spacing,інтэрвал,,tech,"Samsung, MS"
+speed,хуткасць; хуткі,,tech,MS
+split,раздзяліць; раздзяленне,,tech,
+split bar,раздзяляльная панэль,,tech,Samsung
+split view,падзелены экран,,tech,Samsung
+splitter,раздзяляльная панэль,,tech,сінонім split bar
+starred,абранае (favorites),,tech,
+start,запусціць; пуск,,tech,"MS — Пуск, Запуск"
+startup,запуск; запусціць; аўтазапуск,,tech,
+statistics,статыстыка,,tech,
+status,стан,,tech,
+Sticky Keys,Ліпкія клавішы,,tech,
+storage,сховішча,,tech,Samsung
+store,крама,,tech,MS
+store page,старонка выканаўцы (муз.),,tech,Google
+storing,захоўванне,,tech,
+story,гісторыя,,tech,
+stream,плынь,,tech,Google
+subfolder,падпапка,,tech,Samsung
+subscription,падпіска,,tech,Samsung
+subsequent,наступны,,tech,
+subsequent events,наступныя падзеі,,tech,
+subtitle,субцітр,,tech,"Google, Samsung"
+subtitles,субцітры,,tech,"MS, Google"
+summary,зводка,,tech,MS
+support,"падтрымка, падтрымкі",,tech,
+support team,група падтрымкі,,tech,MS
+supported,што падтрымліваецца,падтрымліваемы,tech,"У кантэксце можна і перафармуляваць. Н-д: ""Падтрымліваюцца мовы:"""
+suspend,прыпыніць [працу камп'ютара]; прыпыненне [працы камп'ютара],супынак,tech,"прыпыніць — Google, MS Побач з перазагрузіць і выключыць будзе натуральней выглядаць проста прыпыніць. Для іншых выпадкаў, дзе ўмяшчаецца пішам поўнасцю тры або два(без ""працу"") словы з перавагай у бок першай формы."
+swipe,правесці пальцам; прагартаць,,tech,"MS — стукнуць, выбраць, чырканне, чыркнуць, пракрутка, адзінкавае пастукванне Google — правесці пальцам, прагартаць Samsung — правядзенне"
+switch,"пераключыцца, пераключыць; пераключальнік",,tech,"пераключыцца — Samsung пераключальнік — Samsung, Google, MS"
+symmetry,сіметрыя,,tech,
+symmetryc,сіметрычны,,tech,
+synchronization,сінхранізацыя,,tech,
+synchronize,сінхранізаваць,,tech,
+system,сістэма,,tech,
+tab,укладка (элемент інтэрфейса); табуляцыя (indent),картка,tech,
+tag,цэтлік (ключавое слова); тэг (элемент разметкі),,tech,цэтлік — Samsung
+target,мэтавы; мэта,,tech,
+targeting,таргетынг,,tech,Google
+task,"задача, заданне",,tech,"Google, Samsung — заданне(задача — todo) MS — задача, заданне"
+teal,сіне-зялёны,,tech,
+template,шаблон,,tech,
+temporary,часовы; нерэгулярны,,tech,"MS, Samsung"
+temporary error,нерэгулярная памылка,,tech,Samsung
+theme,тэма,,tech,
+third-party,старонні; старонні суб'ект,,tech,"За выключыннем выпадкаў, калі ў тэксце яўна пералічваюцца першы, другі і трэці бакі"
+this,"гэтая, гэтае, гэтыя, гэты (азначэнне); гэта (частка выказніка)",,tech,Ubuntu - гэта свабодная аперацыйная сістэма. Гэтае абнаўленне патрабуе 2МБ месца на дыску. Гэтая прылада не падтрымліваецца.
+threat,пагроза,,tech,
+threshold,"парог, парога",,tech,
+thumbnail,мініяцюра,,tech,"Google, Samsung"
+tilde,тыльда,,tech,Samsung
+tiling,разбіццё на пліткі,,tech,
+Timor-Leste,Тымор-Лешці,,tech,"CLDR, ТНПА"
+tip,падказка,,tech,Samsung
+title,загаловак; назва,,tech,"MS, Google — загаловак Samsung — загаловак, назва"
+to do,задача; задачы (назва праграмы To Do),,tech,
+to-do,задача,,tech,
+to-dos,задачы,,tech,Google
+today,сёння; сённяшні,,tech,
+todo,задача; TODO (каментарый у кодзе),,tech,MS
+toggle,пераключыць,,tech,"Google, MS"
+toggle blur,пераключэнне размытасці,,tech,
+toggle key,клавіша пераключэння,,tech,
+tomorrow,заўтра,,tech,
+tool,інструмент,,tech,
+Top Free,Топ бясплатных,,tech,Google
+Top Paid,Топ платных,,tech,Google
+touchpad,сэнсарная пляцоўка,,tech,
+track,трэк,,tech,
+trash,сметніца,,tech,
+try a different search,паспрабуйце пашукаць іншае,,tech,
+turn off,выключыць,,tech,
+turn on,уключыць,,tech,
+tutorial,інструкцыя,,tech,
+tween,копія працэса,,tech,
+type,"тып; уводзіць (пароль, звесткі і да т.п.); пісаць (паведамленне); друкаваць (тэкст у рэдактары)",,tech,
+Ubuntu,Ubuntu,,tech,
+Ubuntu Software,Праграмы Ubuntu,,tech,"Часам пішуць проста Software з вялікай літары як назву інструмента, тады перакладаем ""Праграмы"". software як агульнае імя так НЕ перакладаем"
+unable,немагчыма,,tech,
+unauthorized,несанкцыянаваны,,tech,
+uncompressing,распакаванне,,tech,гл. decompressing
+undo,адрабіць,,tech,
+undone,адроблены,,tech,
+unexpected,нечаканы,,tech,няма ў тэрмінах
+unimplimented,нерэалізаваны (прагр.),,tech,
+unit,адзінка,,tech,Samsung
+unknown,невядомы,,tech,Samsung
+unlock,разблакіраваць,,tech,
+unmanaged,некіруемы,,tech,MS
+unmaximize,"скасаваць разгортванне, паменшыць",,tech,гэта калі мы разгорнутае акно робім маленькім
+unmount,адключаць,,tech,Samsung
+unnamed,без назвы; неназваны (калі выкарыстоўваем замест назвы),,tech,
+unresolvable,невырашальны,,tech,
+unsupported,не падтрымліваецца,,tech,Samsung
+unzip,распакаваць,,tech,Samsung
+up,уверх,,tech,MS
+up to date,абноўлены (калі мае месца абнаўленне); актуалізаваны (калі мае месца актуалізацыя),,tech,MS
+upcoming,будучы,,tech,Samsung
+update,абнавіць; абнаўленне,,tech,
+updater,інструмент абнаўлення,,tech,
+upgrade,абнавіць; абнаўленне,,tech,"MS, Samsung — абнавіць MS, Google — абнаўленне"
+upload,"запампаваць, запампоўваць",,tech,
+uploader,запампоўшчык; загрузчык,загрузнік,tech,"Лепш запампоўшчык, бо upload — запампаваць"
+uploading,запампоўванне,,tech,
+usage,выкарыстанне,,tech,
+use,выкарыстоўваць,,tech,
+user,карыстальнік,,tech,
+user account,уліковы запіс,,tech,
+user name,імя карыстальніка,,tech,
+username,імя карыстальніка,,tech,
+utility,утыліта,,tech,"утыліта — Samsung, Google службовая праграма, дапаможная праграма — MS"
+valid,сапраўдны; правільны,,tech,Samsung
+validate,праверыць,,tech,Google
+validation,"праверка, пацверджанне",,tech,MS
+Validator,Сродак праверкі,,tech,Google
+value,значэнне,,tech,
+verified,спраўджаны,,tech,Google
+verify,спраўдзіць,,tech,Google
+variable,пераменная,,tech,MS
+version,"версія, версіі",,tech,
+vertical,вертыкальны,,tech,
+video,відэа,,tech,
+video player,відэапрайгравальнік,,tech,
+view,"рэжым; выгляд (уласцівасць, аб’ект); прагляд (дзеянне)",,tech,"Samsung, Google — рэжым, выгляд, паказ, прагляд MS — выгляд, прагляд, праглядаць"
+violet,ліловы,,tech,
+visible,бачны,,tech,
+visit,наведайце; наведаць; наведанне,,tech,"MS — наведайце, наведаць, перайсці, наведванне Samsung — наведанне"
+visitor,наведвальнік,,tech,Google
+visitors,наведвальнікі,,tech,Google
+Vitsyebsk,Віцебск,,tech,
+Voice Recorder,Дыктафон,,tech,Samsung
+volume,гучнасць,,tech,"Samsung, Google, MS"
+wait,пачакаць,,tech,
+waiting,чаканне,,tech,
+wallpaper,шпалеры,,tech,"Шпалер — MS, Samsung, Google"
+want,хацець,,tech,
+weather,надвор'е,,tech,
+weather reports,метэазводка,,tech,
+web,"вэб; інтэрнэт, інтэрнэту",,tech,Samsung — вэб MS — вэб; інтэрнэт
+web address,вэб-адрас,,tech,MSс
+Web browser,вэб-браўзер,,tech,
+Web browsing,Прагляд вэб-старонак,,tech,MS
+web feed,вэб-канал,,tech,MS
+web filtering,вэб-фільтрацыя,,tech,MS
+Web hosting,Вэб-хостынг,,tech,MS
+web package,вэб-пакет,,tech,MS
+web page,вэб-старонка,,tech,MS
+web portal,вэб-партал,,tech,
+Web query,вэб-запыт,,tech,MS
+Web Runtime,Web Runtime,,tech,Samsung
+Web server,вэб-сервер,,tech,
+Web service,вэб-сэрвіс,,tech,
+web services,вэб-сэрвісы,,tech,
+web site,вэб-сайт; сайт,,tech,"Samsung, MS"
+webpage,вэб-старонка,,tech,Samsung
+website,вэб-сайт; сайт,вэб-старонка,tech,Samsung — вэб-сайт; сайт MS — вэб-старонка
+Webview,Вэб-выгляд,,tech,Samsung
+weekly,штотыдзень; штотыднёвы; за тыдзень,,tech,"MS, Samsung"
+while connected to,падчас злучэння з,,tech,
+white,белы,,tech,
+widget,віджэт,,tech,
+width,шырыня,,tech,
+window,акно,,tech,
+wired,правадны,,tech,
+wireless,бесправадны,,tech,"Samsung, Google, MS"
+wishlist,спіс пажаданняў,,tech,
+word,слова,,tech,
+workspace,працоўная прастора,,tech,MS
+world clocks,сусветныя гадзіннікі,,tech,
+WWW,WWW,,tech,
+yearly,штогод; штогадовы; за год,,tech,"MS, Samsung"
+yellow,жоўты,,tech,
+yes,так,,tech,
+yesterday,учора,,tech,
+your,"ваш, вашы",вашыя,tech,
+zoom,павелічэнне; маштаб; маштабаванне (экрана),,tech,"Samsung — зум, маштаб Google — павелічэнне, маштабаванне MS — павелічэнне, маштаб, маштабаванне"
+zoom in,павялічыць,,tech,Samsung
+zoom out,паменшыць,,tech,Samsung
