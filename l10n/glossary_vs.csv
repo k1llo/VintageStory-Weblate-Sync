@@ -468,7 +468,7 @@ game mode,рэжым гульні,,ui,
 gamma,гама,,ui,
 gate,брама,вароты,building,брама is standard Belarusian; вароты is a Russianism
 gazelle,газэль,газель,creature,Normative Belarusian after hard з
-gear,шасцярня,шасцярэнька,mechanic,шасцярэнька is diminutive/colloquial
+gear,шасцярэнька; шасцярня,,mechanic,шасцярэнька for small/collectible gears; шасцярня for large mechanical gears
 gearbox,каробка перадач,,mechanics,
 gearfoot,шасцерністы,,lore,
 gem,каштоўны камень,,mineral,
@@ -947,7 +947,7 @@ rubble,абломкі,,material,
 ruins,руіны,,lore,
 running bond,лыжковы мур,,building,
 rush matting,цыноўка з трыснягу,,building,
-rusty gear,іржавая шасцярня,іржавая шасцярэнька,item,Consistent with gear = шасцярня
+rusty gear,іржавая шасцярэнька,,item,Currency and collectible item
 rye,жыта,,crops,
 sabre,шабля,,weapon,
 sack,мех,,item,
@@ -1136,7 +1136,7 @@ tar,дзёгаць,,material,
 taruca deer,перуанскі алень,,creature,
 teleporter,тэлепартатар,,block,Alternative: тэлепорт
 tempering,адпал,,mechanic,
-temporal gear,тэмпаральная шасцярня,тэмпаральная шасцярэнька,item,Consistent with gear = шасцярня
+temporal gear,тэмпаральная шасцярэнька,,item,Temporal stability item
 temporal rift,тэмпаральны разлом,,mechanic,
 temporal stability,тэмпаральная стабільнасць,,mechanic,
 temporal storm,тэмпаральны шторм,,mechanic,
