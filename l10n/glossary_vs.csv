@@ -43,6 +43,7 @@ arctic hare,арктычны бяляк,,creature,
 armillary,армілярная сфера,,item,
 arming sword,рыцарскі меч,,weapon,
 armlet,нарукаўнік,,clothing,
+armor crafting stand,стойка для вырабу брані,,mechanics,New custom armor crafting mechanic (consistent with armor stand -> стойка для брані)
 armor stand,стойка для брані,,item,
 arnica,арніка,,plant,
 arrow,страла,,weapon,
@@ -86,6 +87,7 @@ bell pepper,балгарскі перац,,crops,
 bellows,мяхі,,crafting_station,Plural distinguishes from sack ('мех')
 belt,рэмень,,clothing,
 berry,ягада,,food,
+bevor,падбароднік,,armor,Armor crafting stand attachment point
 bighorn ewe,таўстарогая аўца,,fauna,
 bighorn ram,таўстарогі баран,,fauna,
 bighorn sheep,таўстарог,,creature,
@@ -464,6 +466,7 @@ funeral bell,пахавальны званочак,,flora,mushroom
 furniture trader,гандляр мэбляй,,creature,
 galena,галеніт,,mineral,
 gambeson,сцебаны,,armor,
+gamboised linen,сцебанае палатно,,armor,Custom armor under/middle/outer layer component
 game mode,рэжым гульні,,ui,
 gamma,гама,,ui,
 gate,брама,вароты,building,брама is standard Belarusian; вароты is a Russianism
@@ -511,6 +514,7 @@ grenadine,грэнадзін,,food,
 grinding,перамолванне,,mechanic,
 grinding stone,тачыльны камень,,tool,
 grinding wheel,тачыльнае кола,,crafting_station,
+grinding wheel frame,рама тачыльнага кола,,block,Wooden frame for grinding wheel assembly
 grindstone,тачыла,,tool,
 ground storage,наземнае захоўванне,,mechanics,
 grouper,групер,,fauna,
@@ -608,6 +612,7 @@ king bolete,белы грыб,,flora,mushroom
 knapping,адколванне,,mechanic,
 knife,нож,,tool,
 knife blade,лязо нажа,,tool,
+knotted leather rope,вузлавая скураная вяроўка,,tool,Flipping tool for cycling visual variants on armor crafting stand
 kumquat,кумкват,,food,
 labeled chest,куфар з надпісам,,container,
 lace lichen,карункавы лішайнік,,plant,
@@ -651,6 +656,7 @@ linen,палатно,,material,
 linen fiber pulp,цэлюлоза з ільнянога валакна,,material,
 linen sack,палатняны мяшок,,item,
 linkage,цяга,,mechanic,
+linkage arm,рычаг цягі,,mechanic,Mechanical power arm connecting linkage to large bellows
 linseed oil,ільняны алей,,food,
 liquid,вадкасць,,material,
 liquid container,кантэйнер для вадкасці,,ui,
@@ -909,6 +915,7 @@ reed,рагоз,,plant,
 reed chest,кошык з рагозу,,container,
 refractory brick,вогнетрывалая цэгла,,building,
 refractory brick grating,рашотка з вогнетрывалай цэглы,,building,
+reinforced crown gear,умацаваная каронная шасцярня,,mechanic,Mechanical power hybrid crown gear
 reishi,лакіраваны трутавік,,flora,mushroom
 rendered fat,топлены тлушч,,food,
 resin,смала,,material,
@@ -1087,6 +1094,8 @@ steelmaking,выплаўка сталі,,mechanic,
 stew,рагу,,food,
 stick,палка,,item,
 stiletto,стылет,,weapon,
+stink bait,смярдзючая прынада,,item,Fishing mechanic bait for small and medium fish
+stitching kit,набор для шыцця,,tool,Combining tool for custom armor crafting
 stock,булён,,food,
 stone,камень,,rock,
 stone anchor,каменны якар,,tool,
@@ -1124,6 +1133,7 @@ table cloth,абрус,,item,
 tablet,таблічка,,item,
 tableware,посуд,,item,
 tailor,кравец,,class,
+tailored gamboised linen,кроенае сцебанае палатно,,armor,Tailored variant of gamboised linen
 tainted,сапсаваны,,lore,
 tall fern,высокая папараць,,plant,
 tang,хірург,,fauna,
@@ -1134,6 +1144,7 @@ tapir's liver,печань тапіра,,flora,mushroom
 tapir's liver mushroom,печань тапіра,,plant,
 tar,дзёгаць,,material,
 taruca deer,перуанскі алень,,creature,
+tasset,набедранік,,armor,Armor crafting stand attachment point
 teleporter,тэлепартатар,,block,Alternative: тэлепорт
 tempering,адпал,,mechanic,
 temporal gear,тэмпаральная шасцярэнька,,item,Temporal stability item
@@ -1179,6 +1190,7 @@ treasure map,мапа скарбаў,,item,
 tree seed,насенне дрэва,,plant,
 tree stump,пень,,flora,
 triggerfish,спінарог,,fauna,
+trimmed pelt,абрэзаная шкура,,armor,Custom armor under layer component
 trough,карыта,,block,
 true mulga,акацыя бязжылкавая,,tree,
 trumpet,труба,,item,
@@ -1218,6 +1230,7 @@ vinegar,воцат,,food,
 vintage glass,старадаўняе шкло,,building,
 violet web cap,фіялетавы павуціннік,,flora,mushroom
 vise,ціскі,,tool,
+visor,забрала,,armor,Helmet attachment point on armor crafting stand
 vodka,гарэлка,,food,
 voice pitch,вышыня голасу,,ui,
 voice type,тып голасу,,ui,
@@ -1244,6 +1257,7 @@ wavy cap,псілацыбэ сінеючы,,flora,mushroom
 wax,воск,,material,
 waypoint,маркер,,ui,
 weak tannin,слабы танін,,chemical,
+weapon anvil,зброевае кавадла,,block,Beakhorn anvil for weapon smithing
 west,захад,,ui,
 whiskey,віскі,,food,
 white currant,белыя парэчкі,,crop,
@@ -1257,6 +1271,7 @@ wild boar,дзік,,animal,
 wild daisy,дзікі рамонак,,flora/fauna,
 wild hog,кісцевухая свіння,,animal,
 wild warthog,барадаўнік,,animal,
+willow,вярба,,wood,Wood type
 windmill rotor,ротар ветрака,,mechanic,
 windmill sail,ветразь,,item,
 window mode,рэжым акна,,ui,
@@ -1285,6 +1300,7 @@ world generation,генерацыя свету,,mechanic,
 world height,вышыня свету,,ui,
 world map,мапа свету,,ui,
 worldgen,генерацыя свету,,mechanic,
+worm grunter,палка для прываблівання чарвякоў,,tool,Fishing mechanic tool for gathering worms
 wrasse,губан,,fauna,
 wreckfish,паліпрыён,,fauna,
 wrench,ключ,,tool,
