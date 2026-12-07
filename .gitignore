@@ -41,3 +41,4 @@ Thumbs.db
 !dist/changelog_*.txt
 l10n/work/
 dist/
+l10n/workflow.md
