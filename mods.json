@@ -176,8 +176,8 @@
     {
         "name": "Electrical Progressive: Core",
         "modid": "electricalprogressivecore",
-        "version": "3.4.1",
-        "lastUpdated": "2026-12-05"
+        "version": "3.4.2",
+        "lastUpdated": "2026-12-08"
     },
     {
         "name": "Electrical Progressive: Basics",
@@ -194,8 +194,8 @@
     {
         "name": "Electrical Progressive: QoL",
         "modid": "electricalprogressiveqol",
-        "version": "3.4.1",
-        "lastUpdated": "2026-12-05"
+        "version": "3.4.2",
+        "lastUpdated": "2026-12-08"
     },
     {
         "name": "Electrical Progressive: Industry",
