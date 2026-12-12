@@ -5,6 +5,10 @@
     "blockdesc-meathooks": "Best placed somewhere cold and dry - sealed in stone.",
     "block-handbooktitle-meathooks": "Meat Rack",
     "block-handbooktext-meathooks": "Used to <a href=\"handbook://aculinaryartilleryguide\">dry age</a> meat, a process by which fatty cuts of meat are stored near freezing temperatures in climate-controlled environments. Moisture evaporates, desiccating the meat, tenderizing it and concentrating the flavor. This promotes the growth of mold on the external surface, which must be trimmed off before cooking.<br>When holding a compatible item and targeting the meat rack, click <icon name='rightmousebutton'></icon> to hang your item.<br><br>The meat rack can hold items besides meat, such as the <a href=\"handbook://item-cleaver-steel\">cleaver</a>, <a href=\"handbook://block-aculinaryartillery:cauldronmini-iron\">small cauldron</a>, and <a href=\"handbook://block-aculinaryartillery:saucepan-blue-fired\">saucepan</a>.",
+    "blockhelp-herbrack-add-one": "Add one",
+    "blockhelp-herbrack-add-bulk": "Add many",
+    "blockhelp-herbrack-remove-one": "Remove one",
+    "blockhelp-herbrack-remove-bulk": "Remove many",
     "item-bighook-blackbronze": "Large hook (black bronze)",
     "item-bighook-bismuthbronze": "Large hook (bismuth bronze)",
     "item-bighook-brass": "Large hook (brass)",
@@ -167,7 +171,10 @@
     "liquid-container-perish-rate-desc": "<font color=\"lightgreen\">{p0:0.#x||#.#x} perish rate</font>",
     "liquid-container-cure-rate-desc": "<font color=\"lightgreen\">{p0:0.#x||#.#x} cure rate</font>",
     "liquid-container-fulloffhandslot": "You must have an empty offhand slot to open a container.",
+    "liquid-container-nooffhandknife": "You must hold a knife in your offhand slot to unseal a container",
     "not-enough-liquid-wax": "Need {0}L of this liquid to seal a container.",
+    "collectibleobject-perish-rate-desc": "<font color=\"lightgreen\">{p0:0.#x||#.#x} perish rate when applied to a container</font>",
+    "collectibleobject-container-cure-rate-desc": "<font color=\"lightgreen\">{p0:0.#x||#.#x} cure rate when applied to a container</font>",
     "bottle-toofullforrack": "There's too much liquid in this bottle. It would spill if you put it on the rack.",
     "item-stopper-bark-cork": "Cork stopper",
     "item-stopper-wood-aged": "Aged stopper",
@@ -244,6 +251,7 @@
     "efrecipes:x{0} {1} inserted": "x{0} {1} inserted",
     "efrecipes:x{0} {1} leftover": "x{0} {1} leftover",
     "efrecipes:Extra Nutrients": "Extra nutrients",
+    "efrecipes:expanded-food-has-mealsatlossdelay": "<font color=\"lightgreen\">Hearty and filling. Pauses satiety drain like a home-cooked meal.</font>",
     "efrecipes:- {0} {2} sat, {1} hp": "- {0} {2} sat, {1} hp",
     "efrecipes:- {0} {1} sat": "- {0} {1} sat",
     "efrecipes:made with ": "made with ",
@@ -783,5 +791,6 @@
     "block-sealingwaxbrick-wax-red-hard": "Hardened wax brick (red)",
     "block-sealingwaxbrick-wax-white-hard": "Hardened wax brick (white)",
     "block-sealingwaxbrick-wax-yellow-hard": "Hardened wax brick (yellow)",
-    "blockdesc-sealingwaxbrick-*-*-hard": "Bricks meant to preserve that which rots and corrupts."
+    "blockdesc-sealingwaxbrick-*-*-hard": "Bricks meant to preserve that which rots and corrupts.",
+    "block-handbooktext-sealingwaxbrick": "Once you have a liquid container full of hardened wax, press <hk>Ctrl</hk> + <icon name='rightmousebutton'></icon> while targeting the ground to dump its contents, which you can then collect."
 }
