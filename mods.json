@@ -424,5 +424,11 @@
         "modid": "blocksoverlay",
         "version": "4.15.0",
         "lastUpdated": "2026-09-25"
+    },
+    {
+        "name": "Alegacy Steamworks",
+        "modid": "alegacysteamworks",
+        "version": "2.2.0",
+        "lastUpdated": "2026-12-20"
     }
 ]
