@@ -146,8 +146,8 @@
     {
         "name": "Status HUD",
         "modid": "statushudcont",
-        "version": "4.4.1",
-        "lastUpdated": "2026-12-26"
+        "version": "5.0.0-rc.1",
+        "lastUpdated": "2026-12-31"
     },
     {
         "name": "Toolsmith",
@@ -428,7 +428,7 @@
     {
         "name": "Alegacy Steamworks",
         "modid": "alegacysteamworks",
-        "version": "2.5.0",
-        "lastUpdated": "2026-12-22"
+        "version": "3.0.0-pre.1",
+        "lastUpdated": "2026-12-31"
     }
 ]
