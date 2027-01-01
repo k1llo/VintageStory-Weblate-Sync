@@ -8,8 +8,8 @@
     {
         "name": "A Culinary Artillery Experimental",
         "modid": "aculinaryartillery",
-        "version": "2.0.0-dev.35",
-        "lastUpdated": "2026-12-30"
+        "version": "2.0.0-dev.36",
+        "lastUpdated": "2027-01-01"
     },
     {
         "name": "Animal cages",
@@ -146,8 +146,8 @@
     {
         "name": "Status HUD",
         "modid": "statushudcont",
-        "version": "5.0.0-rc.1",
-        "lastUpdated": "2026-12-31"
+        "version": "5.0.0-rc.2",
+        "lastUpdated": "2027-01-01"
     },
     {
         "name": "Toolsmith",
